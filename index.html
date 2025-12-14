@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg apple-nav sticky-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="#"></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#">Store</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Mac</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">iPad</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">iPhone</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Watch</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Vision</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">AirPods</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">TV & Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Entertainment</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Accessories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Support</a></li>
+                </ul>
+            </div>
+            <div class="d-flex gap-3">
+                <a class="nav-link" href="#">🔍</a>
+                <a class="nav-link" href="#">🛒</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Promo Bar -->
+    <div class="promo-bar">
+        Order by 12/22 for free delivery of in-stock items by 12/24. See checkout for specific delivery dates and options. <a href="#">Shop ›</a>
+    </div>
+
+    <!-- Section 1 - iPhone -->
+    <section class="iphone-section">
+        <div class="container">
+            <h1>iPhone</h1>
+            <p>Say hello to the latest generation of iPhone.</p>
+            <div class="mb-4">
+                <button class="btn btn-primary">Learn more</button>
+                <button class="btn btn-outline-primary">Shop iPhone</button>
+            </div>
+            <div class="iphone-image"></div>
+        </div>
+    </section>
+
+    <!-- Section 2 - Gift -->
+    <section class="gift-section">
+        <div class="container">
+            <div class="gift-logo"></div>
+            <h2>Give something special.</h2>
+            <p>Find what they've been waiting for all year.</p>
+            <button class="btn btn-primary">Shop gifts</button>
+        </div>
+    </section>
+
+    <!-- Section 3 - iPad -->
+    <section class="ipad-section">
+        <div class="container">
+            <h1>iPad <span class="air">air</span></h1>
+            <p>Now supercharged by the M3 chip.</p>
+            <div class="mb-4">
+                <button class="btn btn-primary">Learn more</button>
+                <button class="btn btn-outline-primary">Buy</button>
+            </div>
+            <div class="ipad-image"></div>
+        </div>
+    </section>
+
+    <!-- Carousel Section -->
+    <section class="carousel-section">
+        <div class="container-fluid px-0">
+            <div id="appleCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#appleCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#appleCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#appleCarousel" data-bs-slide-to="2"></button>
+                    <button type="button" data-bs-target="#appleCarousel" data-bs-slide-to="3"></button>
+                </div>
+                <div class="carousel-inner">
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="carousel-slide" style="background-image: url('https://tse1.mm.bing.net/th/id/OIP.PCf0J-LhQyW34M2EyIRTbgHaEK?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3');">
+                            <div class="carousel-content">
+                                <p class="carousel-label">Apple TV+</p>
+                                <h3 class="carousel-title">Stream now</h3>
+                                <p class="carousel-subtitle">Drama + Happiness is a state of mind.</p>
+                                <button class="btn btn-light btn-sm">Stream now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="carousel-slide" style="background-image: url('https://th.bing.com/th/id/R.0ae9035d27af7cd6b507d67bbcc7fbc9?rik=U%2bqojXWTmLQ%2bpA&pid=ImgRaw&r=0');">
+                            <div class="carousel-content">
+                                <p class="carousel-label">Apple Music</p>
+                                <h3 class="carousel-title">Sabrina Carpenter: The Zane Lowe Interview</h3>
+                                <button class="btn btn-light btn-sm">Listen now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="carousel-item">
+                        <div class="carousel-slide" style="background-image: url('https://9to5mac.com/wp-content/uploads/sites/6/2025/07/apple-arcade.jpg?quality=82&strip=all&w=1600');">
+                            <div class="carousel-content">
+                                <p class="carousel-label">Apple Arcade</p>
+                                <h3 class="carousel-title">NBA 2K25 Arcade Edition</h3>
+                                <button class="btn btn-light btn-sm">Play now</button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 4 -->
+                    <div class="carousel-item">
+                        <div class="carousel-slide" style="background-image: url('https://s3.ifanr.com/wp-content/uploads/2020/12/title-2.jpg ');">
+                            <div class="carousel-content">
+                                <p class="carousel-label">Apple Fitness+</p>
+                                <h3 class="carousel-title">Inspired by "F1® The Movie"</h3>
+                                <button class="btn btn-light btn-sm">Watch now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#appleCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#appleCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Cards Section -->
+    <section class="product-cards-section">
+        <div class="container">
+            <div class="row g-3">
+                <!-- Card 1 - AirPods Pro 3 -->
+                <div class="col-12 col-md-6">
+                    <div class="product-card">
+                        <h2 class="product-title">AirPods Pro 3</h2>
+                        <p class="product-subtitle">The world's best in-ear<br>Active Noise Cancellation.</p>
+                        <div class="product-buttons mb-4">
+                            <button class="btn btn-primary btn-sm">Learn more</button>
+                            <button class="btn btn-outline-primary btn-sm">Buy</button>
+                        </div>
+                        <div class="product-image" style="background-image: url('https://th.bing.com/th/id/R.3eb2a99f3e5d2a8763c8c8738f367f4f?rik=uvkHJxnAMEl21A&pid=ImgRaw&r=0');"></div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="product-card">
+                        <h2 class="product-title"><span class="apple-icon"></span>WATCH SERIES 11</h2>
+                        <p class="product-subtitle">The ultimate way to watch your health.</p>
+                        <div class="product-buttons mb-4">
+                            <button class="btn btn-primary btn-sm">Learn more</button>
+                            <button class="btn btn-outline-primary btn-sm">Buy</button>
+                        </div>
+                        <div class="product-image" style="background-image: url('https://tse3.mm.bing.net/th/id/OIP.DB6Ss7m8imms_U5JCWbxHwHaHa?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3');"></div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-12 col-md-6">
+                    <div class="product-card card-dark">
+                        <h2 class="product-title">MacBook Pro</h2>
+                        <p class="product-subtitle">Supercharged by M3 Pro and M3 Max.</p>
+                        <div class="product-buttons mb-4">
+                            <button class="btn btn-primary btn-sm">Learn more</button>
+                            <button class="btn btn-outline-light btn-sm">Buy</button>
+                        </div>
+                        <div class="product-image" style="background-image: url('https://tse1.mm.bing.net/th/id/OIP.fX_A8EossK66tOaVH2VvAAHaEK?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3');"></div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-12 col-md-6">
+                    <div class="product-card">
+                        <h2 class="product-title">iPhone 16 Pro</h2>
+                        <p class="product-subtitle">Hello, Apple Intelligence.</p>
+                        <div class="product-buttons mb-4">
+                            <button class="btn btn-primary btn-sm">Learn more</button>
+                            <button class="btn btn-outline-primary btn-sm">Buy</button>
+                        </div>
+                        <div class="product-image" style="background-image: url('https://th.bing.com/th/id/OIP.af0HYiG4tMxlfgRht8jJjwHaHa?o=7&cb=ucfimg2&rm=3&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3');"></div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col-12 col-md-6">
+                    <div class="product-card card-dark">
+                        <h2 class="product-title">Apple Vision Pro</h2>
+                        <p class="product-subtitle">Welcome to spatial computing.</p>
+                        <div class="product-buttons mb-4">
+                            <button class="btn btn-primary btn-sm">Learn more</button>
+                            <button class="btn btn-outline-light btn-sm">Buy</button>
+                        </div>
+                        <div class="product-image" style="background-image: url('https://tse3.mm.bing.net/th/id/OIP.dbjOernekn5rTFcP7pjSTwHaEK?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3');"></div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="col-12 col-md-6">
+                    <div class="product-card">
+                        <h2 class="product-title">HomePod</h2>
+                        <p class="product-subtitle">Profound sound.</p>
+                        <div class="product-buttons mb-4">
+                            <button class="btn btn-primary btn-sm">Learn more</button>
+                            <button class="btn btn-outline-primary btn-sm">Buy</button>
+                        </div>
+                        <div class="product-image" style="background-image: url('https://tse1.mm.bing.net/th/id/OIP.kdyE_9jpCPGhE1kNqqUd2gHaFk?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3');"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="apple-footer">
+        <div class="container">
+            <div class="footer-note">
+                <p>1. Trade-in values will vary based on the condition, year, and configuration of your eligible trade-in device. Not all devices are eligible for credit. You must be at least the age of majority to be eligible to trade in for credit or for an Apple Gift Card. Trade-in value may be applied toward qualifying new device purchase, or added to an Apple Gift Card. Actual value awarded is based on receipt of a qualifying device matching the description provided when estimate was made. Sales tax may be assessed on full value of a new device purchase. In-store trade-in requires presentation of a valid photo ID (local law may require saving this information). Offer may not be available in all stores, and may vary between in-store and online trade-in. Some stores may have additional requirements. Apple or its trade-in partners reserve the right to refuse, cancel, or limit quantity of any trade-in transaction for any reason. More details are available from Apple's trade-in partner for trade-in and recycling of eligible devices. Restrictions and limitations may apply.</p>
+            </div>
+            
+            <div class="row footer-links">
+                <div class="col-6 col-md-2">
+                    <h6>Shop and Learn</h6>
+                    <ul>
+                        <li><a href="#">Store</a></li>
+                        <li><a href="#">Mac</a></li>
+                        <li><a href="#">iPad</a></li>
+                        <li><a href="#">iPhone</a></li>
+                        <li><a href="#">Watch</a></li>
+                        <li><a href="#">Vision</a></li>
+                        <li><a href="#">AirPods</a></li>
+                        <li><a href="#">TV & Home</a></li>
+                        <li><a href="#">AirTag</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                    </ul>
+                    <h6>Apple Wallet</h6>
+                    <ul>
+                        <li><a href="#">Wallet</a></li>
+                        <li><a href="#">Apple Card</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-6 col-md-2">
+                    <h6>Account</h6>
+                    <ul>
+                        <li><a href="#">Manage Your Apple Account</a></li>
+                        <li><a href="#">Apple Store Account</a></li>
+                        <li><a href="#">iCloud.com</a></li>
+                    </ul>
+                    <h6>Entertainment</h6>
+                    <ul>
+                        <li><a href="#">Apple One</a></li>
+                        <li><a href="#">Apple TV+</a></li>
+                        <li><a href="#">Apple Music</a></li>
+                        <li><a href="#">Apple Arcade</a></li>
+                        <li><a href="#">Apple Fitness+</a></li>
+                        <li><a href="#">Apple News+</a></li>
+                        <li><a href="#">Apple Podcasts</a></li>
+                        <li><a href="#">Apple Books</a></li>
+                        <li><a href="#">App Store</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-6 col-md-2">
+                    <h6>Apple Store</h6>
+                    <ul>
+                        <li><a href="#">Find a Store</a></li>
+                        <li><a href="#">Genius Bar</a></li>
+                        <li><a href="#">Today at Apple</a></li>
+                        <li><a href="#">Group Reservations</a></li>
+                        <li><a href="#">Apple Camp</a></li>
+                        <li><a href="#">Apple Store App</a></li>
+                        <li><a href="#">Certified Refurbished</a></li>
+                        <li><a href="#">Apple Trade In</a></li>
+                        <li><a href="#">Financing</a></li>
+                        <li><a href="#">Carrier Deals at Apple</a></li>
+                        <li><a href="#">Order Status</a></li>
+                        <li><a href="#">Shopping Help</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-6 col-md-2">
+                    <h6>For Business</h6>
+                    <ul>
+                        <li><a href="#">Apple and Business</a></li>
+                        <li><a href="#">Shop for Business</a></li>
+                    </ul>
+                    <h6>For Education</h6>
+                    <ul>
+                        <li><a href="#">Apple and Education</a></li>
+                        <li><a href="#">Shop for K-12</a></li>
+                        <li><a href="#">Shop for College</a></li>
+                    </ul>
+                    <h6>For Healthcare</h6>
+                    <ul>
+                        <li><a href="#">Apple and Healthcare</a></li>
+                    </ul>
+                    <h6>For Government</h6>
+                    <ul>
+                        <li><a href="#">Apple and Government</a></li>
+                        <li><a href="#">Shop for Veterans and Military</a></li>
+                        <li><a href="#">Shop for State and Local Employees</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-6 col-md-2">
+                    <h6>Apple Values</h6>
+                    <ul>
+                        <li><a href="#">Accessibility</a></li>
+                        <li><a href="#">Education</a></li>
+                        <li><a href="#">Environment</a></li>
+                        <li><a href="#">Inclusion and Diversity</a></li>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Racial Equity and Justice</a></li>
+                        <li><a href="#">Supply Chain Innovation</a></li>
+                    </ul>
+                    <h6>About Apple</h6>
+                    <ul>
+                        <li><a href="#">Newsroom</a></li>
+                        <li><a href="#">Apple Leadership</a></li>
+                        <li><a href="#">Career Opportunities</a></li>
+                        <li><a href="#">Investors</a></li>
+                        <li><a href="#">Ethics & Compliance</a></li>
+                        <li><a href="#">Events</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>More ways to shop: <a href="#">Find an Apple Store</a> or <a href="#">other retailer</a> near you. Or call 1-800-MY-APPLE.</p>
+                <div class="footer-legal">
+                    <p>Copyright © 2024 Apple Inc. All rights reserved.</p>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Sales and Refunds</a></li>
+                        <li><a href="#">Legal</a></li>
+                        <li><a href="#">Site Map</a></li>
+                    </ul>
+                    <p class="country">United States</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
